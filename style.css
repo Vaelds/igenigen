@@ -1,0 +1,173 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+
+
+
+ a {
+  
+   font-size: 1.2rem;
+   margin-block: 2rem 1rem;
+  letter-spacing: 0.06rem;
+  font-family: Arial, Helvetica, sans-serif;
+    color: rgb(15, 74, 123);
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+  margin-top: 2rem;
+    
+    }
+
+nav {color:rgb(15, 74, 123);
+      font-family: Arial, Helvetica, sans-serif;
+      margin-block: 2rem 1rem;
+      letter-spacing: 0.06rem;
+      font-size: 1.2rem;
+      text-transform: uppercase;
+      line-height: 2rem;
+      margin-left: 2rem; 
+      font-weight: bold;
+    }
+
+#main-title {
+  font-family: "DM Serif Text";
+  color: aquamarine;
+  margin-block: 5rem 2rem;
+  letter-spacing: 0.2rem;
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  text-transform: uppercase;
+
+
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+
+  
+  padding-bottom: 1.4rem;
+
+  
+  background-image:
+    radial-gradient(rgba(0,0,0,0.35) 5px, transparent 6px),   /* skygge-dots */
+    radial-gradient(currentColor 5px, transparent 6px);        /* farve-dots */
+
+  background-size: 22px 12px;
+  background-repeat: repeat-x;
+  background-position:
+    bottom 2px left,   /* skygge lidt lavere */
+    bottom left;       /* farve ovenpå */
+}
+
+
+#title {
+  font-family: "Zalando Sans SemiExpanded";
+  color: aquamarine;
+  margin-block: 3rem 1rem;
+  letter-spacing: 0.2rem;
+   font-size: clamp(2rem, 4vw, 3rem);
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+h3 { 
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: rgb(21, 83, 62);
+ 
+  letter-spacing: 0.2rem;
+  font-size: clamp(1rem, 1vw, 1.5rem);
+  text-transform: uppercase;
+   opacity: 0.50;
+   margin-bottom: 1rem;
+   margin-top: 1rem;
+
+}
+
+body {
+  background-color: #77e28b;
+  padding: 3rem;
+}
+
+
+p{    color:rgb(15, 74, 123);
+      font-family: Arial, Helvetica, sans-serif;
+  
+      letter-spacing: 0.01rem;
+      font-size: 1.2rem;
+    
+    }
+
+dl {
+  font-family: Arial, Helvetica, sans-serif;
+
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  margin-left: auto;     
+  margin-right: auto;    
+
+  letter-spacing: 0.05rem;
+  font-size: 1.2rem;
+  color: rgb(116, 8, 26);
+  font-weight: bold;
+  line-height: 2rem;
+
+  border: 2px solid rgb(116, 8, 26);
+  padding: 1.5rem;
+  border-radius: 8px;
+
+  width: fit-content;    
+  text-align: center;
+
+  background-color: rgba(255, 255, 255, 0.258);
+}
+
+
+dd{
+ 
+  font-size: 1rem; 
+  color:rgb(0, 0, 0);
+  text-align: center;
+  letter-spacing: 0.05rem;
+    opacity: 0.50;
+ 
+
+}
+.dommy
+.gammel,
+.processor,
+.grafikkort,
+.luftkøling,
+.vandkøling,
+.motherboard {   
+
+  border: 0.75rem solid black;
+  box-sizing: border-box;
+
+  margin-bottom: 1rem;
+  margin-top: 2rem;
+
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.662);
+}
+
+
+
+footer {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: darkred;
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-block: 2rem 5rem;
+}
+
+footer, footer * {
+  color: darkred;
+  font-weight: bold;
+}
+
+
